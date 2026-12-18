@@ -137,10 +137,10 @@
     "statusBarItem.activeBackground": "#4c5051",
     "statusBarItem.hoverForeground": "#ffffff",
     "statusBarItem.hoverBackground": "#4c5051",
-    "statusBarItem.prominentForeground": "#bbbbbb",
-    "statusBarItem.prominentBackground": "#6a6a6c",
+    "statusBarItem.prominentForeground": "#ffffff",
+    "statusBarItem.prominentBackground": "#304c80",
     "statusBarItem.prominentHoverForeground": "#ffffff",
-    "statusBarItem.prominentHoverBackground": "#555555",
+    "statusBarItem.prominentHoverBackground": "#304c80",
     "statusBarItem.errorBackground": "#9e2927",
     "statusBarItem.errorHoverForeground": "#ffffff",
     "statusBarItem.warningBackground": "#be9117",
@@ -157,6 +157,9 @@
     "notificationsErrorIcon.foreground": "#db5c5c",
     "notificationsWarningIcon.foreground": "#be9117",
     "notificationsInfoIcon.foreground": "#548af7",
+
+    "banner.background": "#304c80",
+    "banner.foreground": "#ffffff",
 
     "editorGroup.border": "#383a3f",
     "editorGroup.emptyBackground": "#2b2b2b",
