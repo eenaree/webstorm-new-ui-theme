@@ -2,6 +2,14 @@
 
 All notable changes to the "webstorm-new-ui" extension will be documented in this file.
 
+## 3.0.1 (2026-12-18)
+
+### Patch Changes
+
+- Add border color for panel title in new-dark, new-darcula theme ([92307e11](https://github.com/eenaree/webstorm-new-ui-theme/commit/92307e11a88f1c3b39044bfa7643edebd4f7b55d))
+- Match banner and status bar prominent items with active list selection ([0c934c9](https://github.com/eenaree/webstorm-new-ui-theme/commit/0c934c9d2ee47e315c373dd7dad66ccd381739b6))
+- Update input colors to be closer to WebStorm's search field ([ba5fed1](https://github.com/eenaree/webstorm-new-ui-theme/commit/ba5fed14cb605665aef92011183eeccc8e711156))
+
 ## 3.0.0 (2026-12-18)
 
 ### Major Changes
