@@ -8,21 +8,19 @@ For example, I've applied italic styles to built-in objects, types and interface
 
 ## Preview
 
-### New Light
+### Islands (Modern UI)
 
-![Webstorm New Light](https://raw.githubusercontent.com/eenaree/webstorm-new-ui-theme/main/images/preview_new_light.png)
+> Requires `"workbench.experimental.modernUI": true` in `settings.json`.
 
-### New Light with Dark Header
+|                                                      Islands Light                                                      |                                                      Islands Dark                                                      |                                                         Islands New Darcula                                                         |
+| :---------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------: |
+| ![Islands Light](https://raw.githubusercontent.com/eenaree/webstorm-new-ui-theme/main/images/preview_islands-light.png) | ![Islands Light](https://raw.githubusercontent.com/eenaree/webstorm-new-ui-theme/main/images/preview_islands-dark.png) | ![Islands New Darcula](https://raw.githubusercontent.com/eenaree/webstorm-new-ui-theme/main/images/preview_islands-new-darcula.png) |
 
-![Webstorm New Light with Dark Header](https://raw.githubusercontent.com/eenaree/webstorm-new-ui-theme/main/images/preview_new_light_with_darkHeader.png)
+### New
 
-### New Dark
-
-![Webstorm New Dark](https://raw.githubusercontent.com/eenaree/webstorm-new-ui-theme/main/images/preview_new_dark.png)
-
-### New Darcula
-
-![Webstorm New Darcula](https://raw.githubusercontent.com/eenaree/webstorm-new-ui-theme/main/images/preview_new_darcula.png)
+|                                                    New Light                                                    |                                                            New Light with Dark Header                                                            |                                                   New Dark                                                    |                                                     New Darcula                                                     |
+| :-------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------: |
+| ![New Light](https://raw.githubusercontent.com/eenaree/webstorm-new-ui-theme/main/images/preview_new-light.png) | ![New Light with Dark Header](https://raw.githubusercontent.com/eenaree/webstorm-new-ui-theme/main/images/preview_new-light-with-darkHeader.png) | ![New Dark](https://raw.githubusercontent.com/eenaree/webstorm-new-ui-theme/main/images/preview_new-dark.png) | ![New Darcula](https://raw.githubusercontent.com/eenaree/webstorm-new-ui-theme/main/images/preview_new-darcula.png) |
 
 ## Installation
 
@@ -30,6 +28,9 @@ For example, I've applied italic styles to built-in objects, types and interface
 2. Search for `WebStorm New UI Theme`.
 3. Click **Install** to install it.
 4. From Command Palette (**Ctrl+Shift+P**), select `Preferences: Color Theme` and select a theme you want.
+   - `Webstorm Islands Light`
+   - `Webstorm Islands Dark`
+   - `Webstorm Islands New Darcula`
    - `Webstorm New Light`
    - `Webstorm New Light with Dark Header`
    - `Webstorm New Dark`
@@ -47,12 +48,14 @@ For example, I've applied italic styles to built-in objects, types and interface
 ## Recommended Editor Settings
 
 ```json
-"editor.fontFamily": "'Source Code Pro SemiBold'",
+"editor.fontFamily": "'Jetbrains Mono'",
 "editor.inlayHints.fontSize": 12,
 "editor.inlayHints.padding": true,
 "editor.bracketPairColorization.enabled": false,
 "editor.guides.bracketPairs": "active",
 "color-highlight.markRuler": false,
+"editor.scrollbar.verticalScrollbarSize": 8,
+"editor.scrollbar.horizontalScrollbarSize": 8,
 ```
 
 - Changing the color of the indented space uses [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow) extension.
