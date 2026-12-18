@@ -52,7 +52,7 @@
     "sideBarSectionHeader.border": "#ebecf0",
 
     "input.background": "#ffffff",
-    "input.border": "#c8ccd6",
+    "input.border": "#ebecf0",
     "input.foreground": "#6c707e",
     "inputOption.activeBackground": "#d5e1ff",
     "inputOption.activeForeground": "#6c707e",

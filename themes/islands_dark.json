@@ -74,8 +74,8 @@
     "sideBarSectionHeader.foreground": "#dfe1e5",
     "sideBarSectionHeader.border": "#26282c",
 
-    "input.background": "#26282c",
-    "input.border": "#393b40",
+    "input.background": "#212326",
+    "input.border": "#40434a",
     "input.foreground": "#dfe1e5",
     "inputOption.activeBackground": "#2e4d89",
     "inputOption.activeForeground": "#c3c5c8",

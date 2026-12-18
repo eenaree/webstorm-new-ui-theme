@@ -55,7 +55,7 @@
 
     "input.background": "#1e1f22",
     "input.border": "#393b40",
-    "input.foreground": "#cdd0d5",
+    "input.foreground": "#dfe1e5",
     "inputOption.activeBackground": "#36538f",
     "inputOption.activeForeground": "#dfe1e5",
     "inputOption.activeBorder": "#36538f",
