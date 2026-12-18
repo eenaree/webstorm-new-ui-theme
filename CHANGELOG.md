@@ -2,6 +2,16 @@
 
 All notable changes to the "webstorm-new-ui" extension will be documented in this file.
 
+## 3.0.0 (2026-12-18)
+
+### Major Changes
+
+- Support Islands theme for VS Code modern UI ([5b3903b](https://github.com/eenaree/webstorm-new-ui-theme/commit/5b1f1dfdc2a1b4e66af2ee61873d2b94fbe5f354))
+
+### Patch Changes
+
+- Make default theme closer to the classic VS Code UI ([b90a6178](https://github.com/eenaree/webstorm-new-ui-theme/commit/b90a6178bde263ecfe8529e442a2b2cd4a5bfc29))
+
 ## 2.8.2 (2025-11-28)
 
 ### Patch Changes
@@ -277,7 +287,6 @@ All notable changes to the "webstorm-new-ui" extension will be documented in thi
 ### Patch
 
 - In Hover Widget, highlight color of token to be more accurate
-
   - type parameter [#1](https://github.com/eenaree/new-dark-theme/issues/1)
   - variable ([6211559](https://github.com/eenaree/new-dark-theme/commit/6211559ba0746d8da57e94f68042404443463da9))
 

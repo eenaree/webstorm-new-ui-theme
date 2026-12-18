@@ -1,7 +1,7 @@
 {
   "name": "webstorm-new-dark",
   "displayName": "WebStorm New UI Theme",
-  "version": "2.8.2",
+  "version": "3.0.0",
   "publisher": "eenaree",
   "description": "A theme that looks similar to WebStorm New UI",
   "icon": "./images/icon.png",
@@ -23,10 +23,29 @@
     "intellij",
     "new dark",
     "new light",
+    "new darcula",
+    "islands light",
+    "islands dark",
+    "islands new darcula",
     "webstorm"
   ],
   "contributes": {
     "themes": [
+      {
+        "label": "Webstorm Islands Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/islands_dark.json"
+      },
+      {
+        "label": "Webstorm Islands Light",
+        "uiTheme": "vs",
+        "path": "./themes/islands_light.json"
+      },
+      {
+        "label": "Webstorm Islands New Darcula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/islands_new_darcula.json"
+      },
       {
         "label": "Webstorm New Dark",
         "uiTheme": "vs-dark",
