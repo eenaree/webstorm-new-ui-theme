@@ -2,6 +2,14 @@
 
 All notable changes to the "webstorm-new-ui" extension will be documented in this file.
 
+## 3.0.2 (2026-12-19)
+
+### Patch Changes
+
+- Add border color for horizontal panel section ([b793600](https://github.com/eenaree/webstorm-new-ui-theme/commit/b7936003146faba093d526f6d177d5c1f991fa29))
+- Update terminal background color in islands-dark theme ([3d07e1c](https://github.com/eenaree/webstorm-new-ui-theme/commit/3d07e1c7467544a5c752ec62e8d029774b473dc5))
+- Update extensions colors to be closer WebStorm plugins style ([2c2a2c0](https://github.com/eenaree/webstorm-new-ui-theme/commit/2c2a2c02fa13925fc1a9cf67d3c76d8a628ba18f))
+
 ## 3.0.1 (2026-12-18)
 
 ### Patch Changes
