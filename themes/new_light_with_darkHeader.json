@@ -145,6 +145,16 @@
     "banner.background": "#d5e1ff",
     "banner.foreground": "#000000",
 
+    "extensionButton.prominentForeground": "#000000",
+    "extensionButton.prominentBackground": "#ffffff",
+    "extensionButton.prominentHoverBackground": "#ffffff",
+    "extensionButton.foreground": "#000000",
+    "extensionButton.background": "#ffffff",
+    "extensionButton.hoverBackground": "#ffffff",
+    "extensionButton.separator": "#c8ced8",
+    "extensionButton.border": "#c9ccd6",
+    "extensionIcon.starForeground": "#389fd6",
+
     "editorGroup.border": "#ebecf0",
     "editorGroup.emptyBackground": "#f7f8fa",
     "editorGroup.dropBackground": "#ebecf080",
