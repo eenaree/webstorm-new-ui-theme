@@ -114,6 +114,7 @@
     "panelTitle.activeBorder": "#3574f0",
     "panelTitle.activeForeground": "#dfe1e5",
     "panelTitle.inactiveForeground": "#9ea0a8",
+    "panelSection.border": "#26282c",
 
     "terminal.background": "#1e1f22",
     "terminal.foreground": "#bcbec3",

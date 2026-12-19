@@ -113,6 +113,7 @@
     "panelTitle.activeBorder": "#4a88c7",
     "panelTitle.activeForeground": "#ffffff",
     "panelTitle.inactiveForeground": "#bbbbbb",
+    "panelSection.border": "#515151",
 
     "terminal.background": "#2b2b2b",
     "terminal.foreground": "#bbbbbb",

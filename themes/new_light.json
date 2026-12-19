@@ -91,6 +91,7 @@
     "panelTitle.activeForeground": "#000000",
     "panelTitle.inactiveForeground": "#818594",
     "panelTitle.border": "#edeef2",
+    "panelSection.border": "#ebecf0",
 
     "terminal.background": "#ffffff",
     "terminal.foreground": "#000000",
