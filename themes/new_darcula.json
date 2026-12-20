@@ -122,8 +122,12 @@
     "statusBarItem.prominentHoverForeground": "#ffffff",
     "statusBarItem.prominentHoverBackground": "#4b6eaf",
     "statusBarItem.errorBackground": "#9e2927",
+    "statusBarItem.errorForeground": "#ffffff",
+    "statusBarItem.errorHoverBackground": "#9e2927",
     "statusBarItem.errorHoverForeground": "#ffffff",
     "statusBarItem.warningBackground": "#be9117",
+    "statusBarItem.warningForeground": "#ffffff",
+    "statusBarItem.warningHoverBackground": "#be9117",
     "statusBarItem.warningHoverForeground": "#ffffff",
 
     "notificationCenterHeader.foreground": "#bbbbbb",
