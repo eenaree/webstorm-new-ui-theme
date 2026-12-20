@@ -2,6 +2,12 @@
 
 All notable changes to the "webstorm-new-ui" extension will be documented in this file.
 
+## 3.0.3 (2026-12-21)
+
+### Patch Changes
+
+- Remove hover effect on error and warning status bar items ([1fa3bff](https://github.com/eenaree/webstorm-new-ui-theme/commit/1fa3bff1c5fa53f4b60d28829e7726eacfae4a39))
+
 ## 3.0.2 (2026-12-19)
 
 ### Patch Changes
