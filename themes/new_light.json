@@ -401,6 +401,7 @@
         "meta.attribute-selector string.unquoted.attribute-value",
         "meta.property-value variable.argument.css",
         "keyword",
+        "keyword.operator.negation.regexp",
         "keyword.operator.new",
         "keyword.operator.expression",
         "keyword.operator.or.regexp",
