@@ -418,6 +418,7 @@
         "keyword",
         "keyword.operator.new",
         "keyword.operator.expression",
+        "keyword.operator.or.regexp",
         "storage",
         "storage.type",
         "support.type",
