@@ -429,7 +429,6 @@
         "entity.other.attribute-name.placeholder.css",
         "entity.other.attribute-name.placeholder.css punctuation.definition.entity",
         "entity.other.keyframe-offset",
-        "constant.character.escape",
         "punctuation.definition.markdown",
         "punctuation.definition.raw.markdown",
         "punctuation.definition.bold.markdown",
@@ -450,6 +449,13 @@
       "settings": {
         "foreground": "#0133b3",
         "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": ["constant.character.escape"],
+      "settings": {
+        "foreground": "#0037a6",
+        "fontStyle": ""
       }
     },
     {
