@@ -304,10 +304,11 @@
     "textLink.foreground": "#589DF6",
     "textLink.activeForeground": "#57C7FE",
 
+    "settings.headerForeground": "#bbbbbb",
     "settings.modifiedItemIndicator": "#3d6185",
     "settings.dropdownBackground": "#3c3f41",
     "settings.dropdownForeground": "#bbbbbb",
-    "settings.dropdownBorder": "#646464",
+    "settings.dropdownBorder": "#5e6060",
     "settings.checkboxBackground": "#43494a",
     "settings.checkboxForeground": "#a7a7a7",
     "settings.checkboxBorder": "#6b6b6b",
@@ -317,6 +318,10 @@
     "settings.textInputBackground": "#45494a",
     "settings.textInputForeground": "#bbbbbb",
     "settings.textInputBorder": "#646464",
+    "settings.sashBorder": "#323233",
+    "settings.settingsHeaderHoverForeground": "#bbbbbb",
+    "settings.focusedRowBackground": "#3e434c",
+    "settings.focusedRowBorder": "#3e434c",
 
     "welcomePage.background": "#2b2b2b",
     "welcomePage.tileBackground": "#3c3f41",

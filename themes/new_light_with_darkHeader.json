@@ -309,6 +309,7 @@
     "textLink.foreground": "#315fbd",
     "textLink.activeForeground": "#3474f0",
 
+    "settings.headerForeground": "#000000",
     "settings.modifiedItemIndicator": "#3474f0",
     "settings.dropdownBackground": "#ffffff",
     "settings.dropdownForeground": "#000000",
@@ -322,6 +323,10 @@
     "settings.textInputBackground": "#ffffff",
     "settings.textInputForeground": "#000000",
     "settings.textInputBorder": "#c8ccd6",
+    "settings.sashBorder": "#ebecf0",
+    "settings.settingsHeaderHoverForeground": "#000000",
+    "settings.focusedRowBackground": "#d4e2ff",
+    "settings.focusedRowBorder": "#d4e2ff",
 
     "welcomePage.background": "#ffffff",
     "welcomePage.tileBackground": "#f7f8fa",
