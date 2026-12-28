@@ -2,6 +2,12 @@
 
 All notable changes to the "webstorm-new-ui" extension will be documented in this file.
 
+## 3.0.4 (2026-12-28)
+
+### Patch Changes
+
+- Update settings editor color to be closer WebStorm settings style ([45aed1e](https://github.com/eenaree/webstorm-new-ui-theme/commit/45aed1e363aeea28581d8adbedea4498e573a37f))
+
 ## 3.0.3 (2026-12-21)
 
 ### Patch Changes
