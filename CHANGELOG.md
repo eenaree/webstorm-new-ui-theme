@@ -2,6 +2,20 @@
 
 All notable changes to the "webstorm-new-ui" extension will be documented in this file.
 
+## 3.1.0 (2026-12-29)
+
+### Minor Changes
+
+- Add regex alternation (`|`) color ([50344ec](https://github.com/eenaree/webstorm-new-ui-theme/commit/50344ec8a6d7413a5471ff968c785d4c914c86eb))
+- Add regex negated character class (`^`) color([df34c39](https://github.com/eenaree/webstorm-new-ui-theme/commit/df34c3954c47ba53e6cc709222cf98bb54094ca0))
+- Add ANSI color definitions based on WebStorm reworked terminal ([2c1b779](https://github.com/eenaree/webstorm-new-ui-theme/commit/2c1b779a0de2a05c1bfba6321669e6ecd7f1b2d2))
+
+### Patch Changes
+
+- Match type and parameter inlay hint background colors ([cf6c387](https://github.com/eenaree/webstorm-new-ui-theme/commit/cf6c38713e5cce92af6d5bc5d697ab198b679212))
+- Correct escaped character color in light theme ([0bb1c58](https://github.com/eenaree/webstorm-new-ui-theme/commit/0bb1c58c4c8f26c68e19a0aaa5cbf6bfe8864130))
+- Update terminal border color in the Island theme ([d1fd325](https://github.com/eenaree/webstorm-new-ui-theme/commit/d1fd3255bd1d47aa7417379d2d7eb1e35cd03e61))
+
 ## 3.0.4 (2026-12-28)
 
 ### Patch Changes
