@@ -118,7 +118,7 @@
 
     "terminal.background": "#191a1c",
     "terminal.foreground": "#bcbec3",
-    "terminal.border": "#2b2d30",
+    "terminal.border": "#26282c",
     "terminal.ansiBlack": "#000000",
     "terminal.ansiBlue": "#5594fa",
     "terminal.ansiBrightBlack": "#4e5157",
