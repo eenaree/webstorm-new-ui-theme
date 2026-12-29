@@ -225,7 +225,7 @@
     "editorGutter.deletedBackground": "#868a91",
     "editorGutter.foldingControlForeground": "#6f737a",
     "editorIndentGuide.background1": "#323438",
-    "editorLineNumber.activeForeground": "#9ea0a8",
+    "editorLineNumber.activeForeground": "#a1a3ab",
     "editorLineNumber.foreground": "#4b5059",
     "editorUnnecessaryCode.opacity": "#00000066",
     "editorInlayHint.foreground": "#868a90",
