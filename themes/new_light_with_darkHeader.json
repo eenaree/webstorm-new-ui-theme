@@ -291,12 +291,12 @@
     "minimapGutter.modifiedBackground": "#b6d2f2",
     "minimapGutter.deletedBackground": "#c8c8c8",
 
-    "diffEditor.insertedTextBackground": "#669ada4d",
-    "diffEditor.insertedLineBackground": "#acc9ee4d",
-    "diffEditorGutter.insertedLineBackground": "#e6effa",
-    "diffEditor.removedTextBackground": "#9e9d9d4d",
-    "diffEditor.removedLineBackground": "#c3c4c74d",
-    "diffEditorGutter.removedLineBackground": "#ebecf0",
+    "diffEditor.insertedTextBackground": "#6c9fdb4d",
+    "diffEditor.insertedLineBackground": "#afc9ec4d",
+    "diffEditorGutter.insertedLineBackground": "#c2d8f2",
+    "diffEditor.removedTextBackground": "#9b9b9b4d",
+    "diffEditor.removedLineBackground": "#c9c9c94d",
+    "diffEditorGutter.removedLineBackground": "#d6d6d6",
     "diffEditorOverview.insertedForeground": "#b6d2f2",
     "diffEditorOverview.removedForeground": "#c8c8c8",
 
