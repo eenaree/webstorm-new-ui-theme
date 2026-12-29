@@ -238,7 +238,7 @@
     "editor.findRangeHighlightBackground": "#1e46844d",
     "editor.lineHighlightBackground": "#323232",
     "editor.selectionBackground": "#214283",
-    "editor.inactiveSelectionBackground": "#1e468480",
+    "editor.inactiveSelectionBackground": "#9aa4bb4b",
     "editor.selectionHighlightBackground": "#146b2b80",
     "editor.wordHighlightBackground": "#356e3d4d",
     "editor.wordHighlightStrongBackground": "#7546284d",
