@@ -251,7 +251,7 @@
     "editorRuler.foreground": "#4d4d4d",
     "editorLightBulb.foreground": "#f0a732",
     "editorLightBulbAutoFix.foreground": "#c75450",
-    "editorLink.activeForeground": "#538af6",
+    "editorLink.activeForeground": "#589df6",
 
     "editor.findMatchBackground": "#214283",
     "editor.findMatchBorder": "#bbbbbb",
