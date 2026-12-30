@@ -2,6 +2,18 @@
 
 All notable changes to the "webstorm-new-ui" extension will be documented in this file.
 
+## 3.1.1 (2026-12-31)
+
+### Patch Changes
+
+- Unify diff editor and gutter colors ([df5ae20](https://github.com/eenaree/webstorm-new-ui-theme/commit/df5ae20c7d289bebe59a4c4e417c79b184699bcb))
+- Adjust editor line number foreground color ([3bc97a7](https://github.com/eenaree/webstorm-new-ui-theme/commit/3bc97a78dad120d36a6c7fff15bdfe161de48c1b))
+- Update inactive selection background to gray tone ([82f7dd7](https://github.com/eenaree/webstorm-new-ui-theme/commit/82f7dd7b54ff5252200d4e1724dc7e7913cccff0))
+- Improve editor highlight colors accuracy ([2500804](https://github.com/eenaree/webstorm-new-ui-theme/commit/2500804c006894c54e9d26606971c57f77e9d65f))
+- Add highlight for editor sticky scroll ([2be2fd5](https://github.com/eenaree/webstorm-new-ui-theme/commit/2be2fd5a593d70cd8d844c99ff34c56277c8cbf4))
+- Adjust editor active link color ([86b0e63](https://github.com/eenaree/webstorm-new-ui-theme/commit/86b0e63571b17ea06cf289efc453479238ca58c1))
+- Match peek view colors to editor color palette ([b875e93](https://github.com/eenaree/webstorm-new-ui-theme/commit/b875e93da9bcf165bafd426b900ba498785e89cc))
+
 ## 3.1.0 (2026-12-29)
 
 ### Minor Changes
