@@ -306,6 +306,7 @@
 
     "peekView.border": "#42454a",
     "peekViewEditor.background": "#1e1f22",
+    "peekViewEditorGutter.background": "#1e1f22",
     "peekViewEditor.matchHighlightBackground": "#2d543f",
     "peekViewResult.background": "#2b2d30",
     "peekViewResult.fileForeground": "#dfe1e5",
@@ -315,7 +316,7 @@
     "peekViewResult.selectionForeground": "#dfe1e5",
     "peekViewTitle.background": "#393b40",
     "peekViewTitleLabel.foreground": "#dfe1e5",
-    "peekViewTitleDescription.foreground": "#6f737a",
+    "peekViewTitleDescription.foreground": "#858991",
 
     "merge.currentHeaderBackground": "#6ee0934d",
     "merge.currentContentBackground": "#3377544d",
