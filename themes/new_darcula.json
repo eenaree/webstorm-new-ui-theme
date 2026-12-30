@@ -263,6 +263,9 @@
     "editorHoverWidget.border": "#636569",
     "editorHoverWidget.highlightForeground": "#589df6",
 
+    "editorStickyScroll.border": "#4d4d4d",
+    "editorStickyScrollHover.background": "#323232",
+
     "editorOverviewRuler.findMatchForeground": "#83fab180",
     "editorOverviewRuler.selectionHighlightForeground": "#047a15cc",
     "editorOverviewRuler.wordHighlightForeground": "#047a15cc",
