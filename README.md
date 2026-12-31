@@ -58,7 +58,19 @@ For example, I've applied italic styles to built-in objects, types and interface
 "editor.scrollbar.horizontalScrollbarSize": 8,
 ```
 
-- Changing the color of the indented space uses [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow) extension.
+- Changing the color of the indented space uses [Indent Spectra](https://marketplace.visualstudio.com/items?itemName=dcog989.indent-spectra) extension.
+
+```json
+"indentSpectra.colorPreset": "custom",
+"indentSpectra.colors": [
+   "rgba(186, 193, 230, 0.09)",
+   "rgba(161, 230, 205, 0.09)",
+   "rgba(218, 236, 193, 0.09)",
+   "rgba(255, 211, 180, 0.09)",
+   "rgba(255, 168, 161, 0.09)",
+   "rgba(255, 130, 136, 0.09)",
+],
+```
 
 ## Resources
 
