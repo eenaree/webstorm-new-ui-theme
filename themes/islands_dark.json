@@ -227,10 +227,10 @@
     "breadcrumb.activeSelectionForeground": "#dfe1e5",
     "breadcrumbPicker.background": "#2b2d30",
 
-    "scrollbar.background": "#32323280",
-    "scrollbarSlider.activeBackground": "#81818180",
-    "scrollbarSlider.background": "#61616180",
-    "scrollbarSlider.hoverBackground": "#81818180",
+    "scrollbar.background": "#8080801a",
+    "scrollbarSlider.activeBackground": "#80808059",
+    "scrollbarSlider.background": "#80808047",
+    "scrollbarSlider.hoverBackground": "#80808059",
 
     "debugIcon.breakpointForeground": "#db5c5c",
 
