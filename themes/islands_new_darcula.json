@@ -100,7 +100,7 @@
     "gitDecoration.addedResourceForeground": "#629755",
     "gitDecoration.modifiedResourceForeground": "#6897bb",
     "gitDecoration.deletedResourceForeground": "#6c6c6c",
-    "gitDecoration.renamedResourceForeground": "#007c7c",
+    "gitDecoration.renamedResourceForeground": "#3a8484",
     "gitDecoration.stageModifiedResourceForeground": "#6897bb",
     "gitDecoration.stageDeletedResourceForeground": "#6c6c6c",
     "gitDecoration.untrackedResourceForeground": "#d1675a",
