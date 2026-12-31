@@ -232,7 +232,7 @@
     "editorInlayHint.foreground": "#7a7a7a",
     "editorInlayHint.typeBackground": "#f5f5f5",
     "editorInlayHint.parameterBackground": "#f5f5f5",
-    "editorRuler.foreground": "#ebecf0",
+    "editorRuler.foreground": "#edeef2",
     "editorLightBulb.foreground": "#fcc75b",
     "editorLightBulbAutoFix.foreground": "#e35252",
     "editorLink.activeForeground": "#006dcc",
