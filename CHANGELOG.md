@@ -2,6 +2,14 @@
 
 All notable changes to the "webstorm-new-ui" extension will be documented in this file.
 
+## 3.1.2 (2027-01-01)
+
+### Patch Changes
+
+- Improve editor ruler color accuracy ([e5fe3f7](https://github.com/eenaree/webstorm-new-ui-theme/commit/e5fe3f79f654ed82dbc8d802bd2464b2845a3c12))
+- Improve git decoration colors accuracy ([bb59f1d](https://github.com/eenaree/webstorm-new-ui-theme/commit/bb59f1d27d1ca8b84cf8ebc97afbef2c613eb150))
+- Make the scrollbar more transparent for better code visibility ([a01dc09](https://github.com/eenaree/webstorm-new-ui-theme/commit/a01dc09360bc56d9a78b793410dfce332887042d))
+
 ## 3.1.1 (2026-12-31)
 
 ### Patch Changes
